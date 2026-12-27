@@ -4,8 +4,8 @@
 from pathlib import Path
 
 LINE = (
-    "Out of office for New Year's Day: my resolutions are already "
-    "in a meeting without me, and frankly they're doing great."
+    "Out of office for New Year's Day: my resolutions held a meeting "
+    "without me, voted me most improved, and adjourned until January 2."
 )
 
 
@@ -15,7 +15,7 @@ def main() -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
     destination = output_dir / "entry.txt"
     destination.write_text(LINE + "\n", encoding="utf-8")
-    print(f"Wrote {destination}")
+    print(f"Wrote {destination}: {LINE}")
 
 
 if __name__ == "__main__":
